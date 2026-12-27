@@ -11,13 +11,18 @@ const ThemeButton = () => {
       : "text-lg sm:text-xl md:text-2xl text-dark-app-name-text";
 
   return (
-    <div onClick={toggleTheme} className="w-fit cursor-pointer">
+    <button
+      type="button"
+      onClick={toggleTheme}
+      className="w-fit cursor-pointer"
+      aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+    >
       {theme === "dark" ? (
         <Sun className={iconColorClass} />
       ) : (
         <MoonStar className={iconColorClass} />
       )}
-    </div>
+    </button>
   );
 };
 

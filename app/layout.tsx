@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Roboto } from "next/font/google";
+import { Nunito } from "next/font/google";
 import "./globals.css";
 import {
   appData,
@@ -8,18 +8,19 @@ import {
 } from "./common/constants";
 import Script from "next/script";
 
-const roboto = Roboto({
+const nunito = Nunito({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-roboto",
-  weight: ["400", "500", "700"], // optional: choose weights you need
+  variable: "--font-nunito",
+  weight: ["600", "700", "800", "900"],
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(openGraphMetadata.url),
   title: appData.name,
   description: appData.description,
   icons: {
-    icon: "/AppLogo/AppLogo.png",
+    icon: "/AppLogo/AppLogo.svg",
   },
   openGraph: openGraphMetadata,
   twitter: twitterMetadata,
@@ -32,7 +33,7 @@ export default function RootLayout({
 }>) {
   const GoogleAnalyticsId = "G-B28R21DJWJ";
   return (
-    <html lang="en" className={roboto.variable}>
+    <html lang="en" className={nunito.variable}>
       <head>
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GoogleAnalyticsId}`}
@@ -47,7 +48,7 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body>{children}</body>
+      <body className="font-sans">{children}</body>
     </html>
   );
 }

@@ -13,21 +13,25 @@ const SocialIcons = () => {
       id: "email",
       icon: faEnvelope,
       url: appData.socialLinks.email,
+      label: "Email",
     },
     {
       id: "twitter",
       icon: faXTwitter,
       url: appData.socialLinks.twitter,
+      label: "X",
     },
     {
       id: "linkedin",
       icon: faLinkedin,
       url: appData.socialLinks.linkedin,
+      label: "LinkedIn",
     },
     {
       id: "website",
       icon: faGlobe,
       url: appData.socialLinks.website,
+      label: "Website",
     },
   ];
   return (
@@ -35,12 +39,13 @@ const SocialIcons = () => {
       <div className="flex flex-row gap-2">
         {socialLinksData.map((link) => (
           <a
-            key={link?.id}
-            href={link?.url}
+            key={link.id}
+            href={link.url}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={link.label}
           >
-            <FontAwesomeIcon icon={link?.icon} className={iconClass} />
+            <FontAwesomeIcon icon={link.icon} className={iconClass} />
           </a>
         ))}
       </div>

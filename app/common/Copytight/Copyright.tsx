@@ -1,7 +1,12 @@
+import Link from "next/link";
+
 const Copyright = () => {
   return (
-    <div className="md: text-light-copytight-text dark:text-dark-copytight-text pb-2 pb-6 text-center text-sm opacity-70 sm:pb-4">
-      © Nilesh Kamble 2025
+    <div className="flex flex-col items-center gap-2 pb-6 text-center text-sm font-semibold text-light-copytight-text dark:text-dark-copytight-text sm:pb-4">
+      <Link href="/privacy" className="underline-offset-4 hover:underline">
+        Privacy Policy
+      </Link>
+      <p>© Nilesh Kamble 2026</p>
     </div>
   );
 };

@@ -1,7 +1,8 @@
 export const appData = {
-  name: "App Name",
-  title: "App Title",
-  description: "This is a brief description of the app.",
+  name: "Cell Blocks",
+  title: "Fill the grid with rectangles.",
+  description:
+    "A Shikaku puzzle game for iPhone and iPad. Every number is a rectangle’s area. Drag to cover each clue, fill every cell, and solve a unique board.",
   isLaunched: false,
   socialLinks: {
     email: "mailto:theillustrator2001@gmail.com",
@@ -13,6 +14,38 @@ export const appData = {
     "https://apps.apple.com/in/developer/nilesh-kamble/id1790227862",
 };
 
+export const howToPlay = [
+  "Drag to draw a rectangle on the grid.",
+  "Each rectangle must contain exactly one number.",
+  "The number is the rectangle’s area, so a 6 covers six cells.",
+  "Rectangles cannot overlap. Fill every cell to win.",
+  "Gray blocks are given clues. They are already solved.",
+  "A wrong rectangle costs a heart. Easy allows 2 mistakes, Medium 3, and Hard or Custom 5.",
+];
+
+export const features = [
+  {
+    title: "Unique puzzles",
+    description: "Every board is generated on device and has one solution.",
+    fill: "bg-block-yellow",
+  },
+  {
+    title: "Easy to Hard",
+    description: "Play 6×6, 8×8, or 10×10, or pick a custom grid from 4×4 to 12×12.",
+    fill: "bg-block-orange",
+  },
+  {
+    title: "Color by area",
+    description: "Solved rectangles share a color when they cover the same number of cells.",
+    fill: "bg-block-green",
+  },
+  {
+    title: "Switchable themes",
+    description: "Classic, Greyscale, and five bright palettes, including Candy Pop and Neo-Tokyo.",
+    fill: "bg-block-blue",
+  },
+];
+
 export const openGraphMetadata = {
   title: appData.name,
   description: appData.description,
@@ -21,7 +54,7 @@ export const openGraphMetadata = {
   siteName: appData.name,
   images: [
     {
-      url: "/AppLogo/AppLogo.png",
+      url: "/AppLogo/AppLogo.svg",
       width: 1200,
       height: 630,
       alt: appData.name,
@@ -35,6 +68,6 @@ export const twitterMetadata = {
   card: "summary_large_image",
   title: appData.name,
   description: appData.description,
-  images: ["/AppLogo/AppLogo.png"],
+  images: ["/AppLogo/AppLogo.svg"],
   creator: "@devillus1972",
 };
